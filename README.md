@@ -16,7 +16,6 @@ Harmony ZL 是基于 [Zalith Launcher 2](https://github.com/ZalithLauncher/Zalit
   - 26.3 及以上（含 26.3 快照）：MobileGL（无 Vulkan 版本）
 - Minecraft 26.2+ 启动前会强制把实例 `options.txt` 的 `preferredGraphicsBackend` 写为 `opengl`，避免使用鸿蒙设备不完整的 Vulkan 实现。
 - arm64 设备且 Java 17+ 启动时自动追加 `-XX:+UnlockExperimentalVMOptions -XX:UseSVE=0`（Java 8 不追加）。
-- 设置页已隐藏 JVM 参数输入项，但内部仍会应用上述参数。
 - 应用改名 Harmony ZL，使用鸿蒙蓝色风格图标。
 
 ## 注意事项
