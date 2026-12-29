@@ -6,7 +6,7 @@ Harmony ZL 是基于 [Zalith Launcher 2](https://github.com/ZalithLauncher/Zalit
 
 - GitHub Releases：[mctangrc/Harmony-ZL2 Releases](https://github.com/mctangrc/Harmony-ZL2/releases)
 - 架构：arm64-v8a；包名：`com.movtery.zalithlauncher.v2`
-- 当前版本：`2.9.3-HarmonyZL.1`（versionCode 200054）
+- 当前版本：`2.9.3-HarmonyZL.2`（versionCode 200055）
 
 ## 鸿蒙适配
 
